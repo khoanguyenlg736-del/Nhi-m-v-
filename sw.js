@@ -1,6 +1,6 @@
 'use strict';
-const CACHE = 'nvn-v1';
-const ASSETS = ['./', 'index.html', 'app.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
+const CACHE = 'nvn-v2';
+const ASSETS = ['./', 'index.html', 'app.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-mic-192.png'];
 
 /* ---- IndexedDB: danh sách nhắc hẹn dùng chung với trang ---- */
 function openDb() {

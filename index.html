@@ -113,6 +113,20 @@ nav button[aria-current="page"]{color:var(--primary)}
 #toast{position:fixed;left:50%;bottom:calc(150px + var(--safe-b));transform:translateX(-50%);max-width:92vw;background:var(--ink);color:var(--bg);padding:10px 14px;border-radius:12px;display:none;gap:12px;align-items:center;font-size:.9rem;z-index:5}
 #toast.show{display:flex}
 #toast button{color:var(--hi);font-weight:700}
+
+.warn{background:var(--late-bg);color:var(--late);border-radius:6px;padding:1px 7px;font-weight:600}
+.note.preview{flex-direction:column;align-items:stretch;gap:8px;border-left-color:var(--primary)}
+.pv-label{font-size:.8rem;color:var(--muted)}
+.pv-title{font-weight:700;font-size:1.02rem;word-break:break-word}
+.pv-meta{color:var(--muted);font-size:.85rem}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips .chip{background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:5px 11px;font-size:.82rem;font-weight:400;text-align:left}
+.note.preview .grp{justify-content:flex-end}
+#tap{position:fixed;inset:0;z-index:9;display:grid;place-items:center;align-content:center;gap:18px;background:color-mix(in srgb,var(--bg) 94%,transparent);padding:24px;text-align:center;color:var(--ink)}
+#tap[hidden]{display:none}
+#tap .big{width:120px;height:120px;border-radius:50%;background:var(--primary);color:var(--primary-ink);display:grid;place-items:center;animation:pulse 1.4s infinite}
+#tap .big svg{width:54px;height:54px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#tap p{margin:0;font-weight:700;font-size:1.1rem}
 </style>
 </head>
 <body>
@@ -150,6 +164,10 @@ nav button[aria-current="page"]{color:var(--primary)}
     <svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.5-5.8M4 4v4h4M12 8v4l3 2"/></svg>7 ngày qua
   </button>
 </nav>
+<button id="tap" hidden aria-label="Chạm để nói">
+  <span class="big"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span>
+  <p>Chạm để nói nhiệm vụ</p>
+</button>
 <div id="toast" role="status"></div>
 <script src="app.js"></script>
 </body>
